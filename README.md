@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Moved to `genesis-suite`.** Keep your current installation. For updates and new issues, use the maintained project. This repository preserves the previous version and its history.
+>
+> **[Open genesis-suite](../../../../genesis-suite/tree/codex/initial-release/modules/genesis-plan-graph)** · [Download this component only](../../../../genesis-suite/releases/download/standalone-2026.12/genesis-plan-graph.zip)
+
 ![Plan Graph](docs/cover-v2.svg)
 
 # genesis-plan-graph
@@ -51,8 +56,7 @@ Each node has an ID, task label, `dependsOn` IDs, and `owns` paths. Write nodes 
 ## Quickstart
 
 ```sh
-git clone https://github.com/Wassimyounes01/genesis-plan-graph.git
-cd genesis-plan-graph
+# Open a terminal inside the extracted project folder.
 npm test
 npm run demo
 ```
@@ -98,8 +102,8 @@ The tests cover dependency-ready selection, disjoint ownership, cycles, missing 
 
 ## Related components
 
-- [genesis-task-ledger](https://github.com/Wassimyounes01/genesis-task-ledger) records criterion-bound checks and reviewed artifacts.
-- [genesis-task-adaptation](https://github.com/Wassimyounes01/genesis-task-adaptation) turns feedback into explicit revisions and rechecks.
-- [genesis-context-graph](https://github.com/Wassimyounes01/genesis-context-graph) finds current source-backed attributes for a target task.
-- [genesis-worker-router](https://github.com/Wassimyounes01/genesis-worker-router) applies deadlines, retries, account caps, and concurrency limits to injected providers.
-- [genesis-suite](https://github.com/Wassimyounes01/genesis-suite) integrates the public modules.
+- **genesis-task-ledger** records criterion-bound checks and reviewed artifacts.
+- **genesis-task-adaptation** turns feedback into explicit revisions and rechecks.
+- **genesis-context-graph** finds current source-backed attributes for a target task.
+- **genesis-worker-router** applies deadlines, retries, account caps, and concurrency limits to injected providers.
+- **genesis-suite** integrates the public modules.
